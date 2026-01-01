@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amrutha T R | Software Developer</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #f4f6f8;
+        color: #333;
+    }
+
+    header {
+        background: linear-gradient(135deg, #6a11cb, #ff8c42);
+        color: white;
+        text-align: center;
+        padding: 60px 20px;
+    }
+
+    header h1 {
+        margin-bottom: 10px;
+        font-size: 40px;
+    }
+
+    header p {
+        max-width: 700px;
+        margin: auto;
+    }
+
+    .links a {
+        display: inline-block;
+        margin: 10px;
+        padding: 10px 18px;
+        background: white;
+        color: #6a11cb;
+        text-decoration: none;
+        border-radius: 20px;
+        font-weight: bold;
+    }
+
+    section {
+        max-width: 1100px;
+        margin: auto;
+        padding: 50px 20px;
+    }
+
+    h2 {
+        border-left: 5px solid #ff8c42;
+        padding-left: 10px;
+    }
+
+    .skills, .projects {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+    }
+
+    .card {
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .card a {
+        text-decoration: none;
+        color: #ff8c42;
+        font-weight: bold;
+    }
+
+    footer {
+        background: #111;
+        color: white;
+        text-align: center;
+        padding: 20px;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Amrutha T R</h1>
+    <h3>Software Developer | Full-Stack Enthusiast</h3>
+    <p>
+        Passionate software developer skilled in building full-stack and mobile applications.
+        Interested in creating scalable, user-friendly solutions using modern technologies.
+    </p>
+    <div class="links">
+        <a href="mailto:amrutha@email.com">Email</a>
+        <a href="https://linkedin.com/in/yourprofile" target="_blank">LinkedIn</a>
+        <a href="https://github.com/yourgithub" target="_blank">GitHub</a>
+    </div>
+</header>
+
+<section>
+    <h2>Technical Skills</h2>
+    <div class="skills">
+        <div class="card">
+            <h3>Languages</h3>
+            <p>Java, Python, JavaScript, Kotlin, SQL</p>
+        </div>
+        <div class="card">
+            <h3>Frameworks</h3>
+            <p>React, Node.js, Jetpack Compose</p>
+        </div>
+        <div class="card">
+            <h3>Tools</h3>
+            <p>Git, Firebase, Docker, Android Studio</p>
+        </div>
+        <div class="card">
+            <h3>Databases</h3>
+            <p>MySQL, Firebase Firestore, Room DB</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Projects</h2>
+    <div class="projects">
+        <div class="card">
+            <h3>SpendSense – Expense Tracker</h3>
+            <p>
+                Android app to manage income and expenses using Jetpack Compose,
+                Room Database, and Firebase Authentication.
+            </p>
+            <p><strong>Challenge:</strong> Data synchronization</p>
+            <p><strong>Solution:</strong> MVVM + Room observers</p>
+            <a href="#">View Project</a>
+        </div>
+
+        <div class="card">
+            <h3>Firebase Login System</h3>
+            <p>
+                Secure authentication using Email/Password and Google Sign-In.
+            </p>
+            <p><strong>Challenge:</strong> Error handling</p>
+            <p><strong>Solution:</strong> Proper validation and callbacks</p>
+            <a href="#">View Project</a>
+        </div>
+
+        <div class="card">
+            <h3>Personal Portfolio Website</h3>
+            <p>
+                Responsive portfolio built using HTML, CSS, and JavaScript.
+            </p>
+            <p><strong>Challenge:</strong> Responsive layout</p>
+            <p><strong>Solution:</strong> Flexbox & grid</p>
+            <a href="#">Live Demo</a>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Work Experience</h2>
+    <div class="card">
+        <h3>Software Developer Intern</h3>
+        <p><strong>Company:</strong> XYZ Technologies</p>
+        <p><strong>Duration:</strong> Jan 2024 – Jun 2024</p>
+        <ul>
+            <li>Built Android UI using Jetpack Compose</li>
+            <li>Integrated Firebase authentication</li>
+            <li>Worked with Git and Agile methodology</li>
+        </ul>
+    </div>
+</section>
+
+<section>
+    <h2>Education</h2>
+    <div class="card">
+        <p><strong>Bachelor of Computer Science</strong></p>
+        <p>ABC College of Engineering</p>
+        <p>Graduation Year: 2024</p>
+        <p><strong>Certifications:</strong> Full-Stack Development, Android Development</p>
+    </div>
+</section>
+
+<section>
+    <h2>Additional Information</h2>
+    <div class="card">
+        <ul>
+            <li>Technical blogs and documentation writing</li>
+            <li>Hackathon participation</li>
+            <li>Open-source contributions</li>
+            <li>Volunteer coding mentor</li>
+        </ul>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 Amrutha T R | Software Developer</p>
+</footer>
+
+<script>
+    // Simple fade-in effect
+    document.querySelectorAll("section").forEach(section => {
+        section.style.opacity = 0;
+        section.style.transition = "opacity 1s";
+    });
+
+    window.addEventListener("scroll", () => {
+        document.querySelectorAll("section").forEach(section => {
+            if (section.getBoundingClientRect().top < window.innerHeight - 100) {
+                section.style.opacity = 1;
+            }
+        });
+    });
+</script>
+
+</body>
+</html>
